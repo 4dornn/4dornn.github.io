@@ -67,9 +67,29 @@
       margin-bottom: 16px;
     }
 
-    .empty-note {
+    .project-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .project {
+      background: #111113;
+      border: 1px solid #27272a;
+      border-radius: 6px;
+      padding: 16px;
+    }
+
+    .project-title {
+      color: #ffffff;
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .project-desc {
       color: #a1a1aa;
-      font-size: 0.9rem;
+      font-size: 0.85rem;
     }
 
     footer {
@@ -92,7 +112,17 @@
 
     <section>
       <h2>projects</h2>
-      <p class="empty-note">not much yet but i do have a discord serv</p>
+      <div class="project-list">
+        <div class="project">
+          <div class="project-title">roblox game</div>
+          <div class="project-desc">arena fighting game with custom weapon progression, timed map events, and admin controls built in luau.</div>
+        </div>
+
+        <div class="project">
+          <div class="project-title">discord utilities</div>
+          <div class="project-desc">python moderation and server management bot with slash commands, logging, and anti-raid tools.</div>
+        </div>
+      </div>
     </section>
 
     <footer>
